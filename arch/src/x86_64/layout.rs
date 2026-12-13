@@ -112,6 +112,9 @@ pub const KVM_IDENTITY_MAP_SIZE: u64 = 4 << 10;
 pub const TPM_START: GuestAddress = GuestAddress(0xfed4_0000);
 pub const TPM_SIZE: u64 = 0x1000;
 
+// ACPI Time and Alarm Device (TAD)
+pub const ACPI_TAD_MAPPED_IO_START: GuestAddress = GuestAddress(0xfed5_0000);
+
 // IOAPIC
 pub const IOAPIC_START: GuestAddress = GuestAddress(0xfec0_0000);
 pub const IOAPIC_SIZE: u64 = 0x20;
